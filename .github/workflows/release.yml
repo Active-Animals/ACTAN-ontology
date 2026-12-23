@@ -13,7 +13,7 @@ on:
 jobs:
   release:
     runs-on: ubuntu-latest
-    container: obolibrary/odkfull:v1.6
+    container: obolibrary/odkfull:v1.7
     permissions:
       contents: write
 
