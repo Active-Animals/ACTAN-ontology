@@ -55,3 +55,9 @@ robot:
     report_on:
       - actan-base.owl
       - edit
+    # dc-properties left out: the WebProtege export (components/actan-webprotege.owl) uses dc:source and dc:contributor
+    custom_sparql_checks:
+      - owldef-self-reference
+      - iri-range
+      - label-with-iri
+      - multiple-replaced_by
